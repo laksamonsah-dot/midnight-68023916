@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Gallery สัตว์น่ารัก</title>
+
+    <!-- รองรับการแสดงผลทุกอุปกรณ์ -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .gallery {
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .gallery h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* แสดงรูปแถวละ 3 รูป */
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        /* กล่องครอบรูป */
+        .img-box {
+            overflow: hidden;
+            border-radius: 10px;
+            aspect-ratio: 4 / 3;   /* รูปทุกภาพขนาดเท่ากัน */
+        }
+
+        /* รูปภาพ */
+        .img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        /* ซูมเมื่อเมาส์ชี้ */
+        .img-box img:hover {
+            transform: scale(1.2);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .gallery-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .gallery-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        footer {
+            background-color: #222;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ส่วนหัว -->
+    <header>
+        <h1>เว็บไซต์แกลเลอรีรูปภาพ</h1>
+    </header>
+
+    <!-- ส่วน Gallery -->
+    <section class="gallery">
+        <h2>Gallery สัตว์น่ารัก</h2>
+
+        <div class="gallery-container">
+
+            <div class="img-box">
+                <img src="images/rabbit.jpg" alt="กระต่าย">
+            </div>
+
+            <div class="img-box">
+                <img src="images/dog.jpg" alt="หมา">
+            </div>
+
+            <div class="img-box">
+                <img src="images/cat.jpg" alt="แมว">
+            </div>
+
+            <div class="img-box">
+                <img src="images/bird.jpg" alt="นก">
+            </div>
+
+            <div class="img-box">
+                <img src="images/hamster.jpg" alt="หนูแฮมเตอร์">
+            </div>
+
+            <div class="img-box">
+                <img src="images/squirrel.jpg" alt="กระรอก">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ส่วน Footer -->
+    <footer>
+        <p>&copy; Copyright</p>
+        <p>รหัสนักศึกษา 68023916 ชื่อ ลักษมณ นามสกุล สหัสทันต์ธนัท</p>
+    </footer>
+
+</body>
+</html>
+
